@@ -1,0 +1,8 @@
+{
+    "pythonPath": "d:/SEMESTER 6/EduPredict/venv/Scripts/python.exe",
+    "venvPath": "d:/SEMESTER 6/EduPredict",
+    "venv": "venv",
+    "pythonVersion": "3.13",
+    "reportMissingModuleSource": false,
+    "extraPaths": ["d:/SEMESTER 6/EduPredict"]
+}

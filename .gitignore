@@ -1,0 +1,29 @@
+# Python environment
+venv/
+.venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit configurations
+.streamlit/
+
+# Models & Data (Opsional jika ingin di-ignore, tapi trained_model.pkl & student_data.csv bisa dimasukkan agar siap pakai)
+# models/*.pkl
+# data/*.csv
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
